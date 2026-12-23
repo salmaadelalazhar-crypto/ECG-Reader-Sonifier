@@ -1,0 +1,8 @@
+PySide6>=6.8,<6.10
+numpy>=1.24
+pydicom>=3.0
+pyttsx3>=2.90
+comtypes>=1.2; sys_platform == "win32"
+pywin32>=306; sys_platform == "win32"
+lameenc>=1.7
+openpyxl>=3.1
