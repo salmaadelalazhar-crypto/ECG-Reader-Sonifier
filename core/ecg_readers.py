@@ -1,10 +1,8 @@
 """Multi-format local readers for ECG waveform files."""
 from __future__ import annotations
 
-import csv
 import json
 import re
-import struct
 from dataclasses import dataclass
 from pathlib import Path
 
